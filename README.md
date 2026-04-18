@@ -1,18 +1,57 @@
-# React + Vite
+# MineWorld Digital
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Performance-first digital marketing agency website. Built for the Dubai launch with operations across India.
 
-Currently, two official plugins are available:
+**Core:** Ads (Meta, Google, YouTube, TikTok, LinkedIn)
+**Supporting:** Video editing, creative design, social media, lead generation, SEO.
+**Industries:** Real Estate, Clinics & Healthcare, Production Houses, E-commerce & D2C, Restaurants, Education.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Stack
 
-## React Compiler
+- React 18
+- Vite 5
+- Plain CSS (no framework) — custom Dubai-premium dark theme with gold + accent palette
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+## Getting started
 
-Note: This will impact Vite dev & build performances.
+```bash
+npm install
+npm run dev      # start local dev server
+npm run build    # production build
+npm run preview  # preview the production build
+```
 
-## Expanding the ESLint configuration
+The dev server runs on http://localhost:5173 by default.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Project layout
+
+```
+src/
+  App.jsx                — page composition
+  main.jsx               — React entry
+  styles/global.css      — all styling (theme + components)
+  components/
+    Navbar.jsx
+    Hero.jsx
+    Stats.jsx
+    Services.jsx
+    Industries.jsx
+    Process.jsx
+    CaseStudies.jsx
+    WhyUs.jsx
+    Testimonials.jsx
+    Contact.jsx
+    Footer.jsx
+```
+
+## Content to replace before launch
+
+- Contact phone numbers & email in `Contact.jsx` and `Footer.jsx`
+- Case study numbers in `CaseStudies.jsx`
+- Testimonial names/quotes in `Testimonials.jsx`
+- Real office address in `Contact.jsx`
+- Replace form submit handler in `Contact.jsx` with your CRM / email API
+
+## Branch
+
+Feature branch: `claude/digital-marketing-ads-platform-Ktm8B`
