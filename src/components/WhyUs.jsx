@@ -11,14 +11,14 @@ export default function WhyUs() {
   return (
     <section>
       <div className="container">
-        <div className="section-head">
+        <div className="section-head reveal">
           <span className="eyebrow">Why MineWorld</span>
           <h2>Built different, priced <span className="grad-text">honest</span>.</h2>
         </div>
 
         <div className="why-grid">
-          {ITEMS.map((i) => (
-            <div key={i.title} className="why-item">
+          {ITEMS.map((i, idx) => (
+            <div key={i.title} className="why-item reveal" style={{ transitionDelay: `${idx * 60}ms` }}>
               <div className="ic">{i.ic}</div>
               <div>
                 <h3>{i.title}</h3>

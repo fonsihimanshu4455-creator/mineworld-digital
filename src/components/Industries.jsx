@@ -41,7 +41,7 @@ export default function Industries() {
   return (
     <section id="industries">
       <div className="container">
-        <div className="section-head">
+        <div className="section-head reveal">
           <span className="eyebrow">Industries we dominate</span>
           <h2>From <span className="grad-text">Real Estate</span> to <span className="grad-text">Clinics</span> — we know what sells.</h2>
           <p>
@@ -51,8 +51,8 @@ export default function Industries() {
         </div>
 
         <div className="ind-grid">
-          {INDUSTRIES.map((i) => (
-            <article key={i.title} className="ind-card">
+          {INDUSTRIES.map((i, idx) => (
+            <article key={i.title} className="ind-card reveal" style={{ transitionDelay: `${idx * 60}ms` }}>
               <span className="ind-emoji" aria-hidden="true">{i.emoji}</span>
               <h3>{i.title}</h3>
               <p>{i.desc}</p>

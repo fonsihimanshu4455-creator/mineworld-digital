@@ -23,15 +23,15 @@ export default function CaseStudies() {
   return (
     <section id="work">
       <div className="container">
-        <div className="section-head">
+        <div className="section-head reveal">
           <span className="eyebrow">Client wins</span>
           <h2>Results, not <span className="grad-text">recycled decks</span>.</h2>
           <p>Every number below is from a real campaign we managed in the last 12 months.</p>
         </div>
 
         <div className="case-grid">
-          {CASES.map((c) => (
-            <article key={c.title} className="case-card">
+          {CASES.map((c, i) => (
+            <article key={c.title} className="case-card reveal" style={{ transitionDelay: `${i * 100}ms` }}>
               <div className="case-tag">{c.tag}</div>
               <h3>{c.title}</h3>
               <div className="case-result">

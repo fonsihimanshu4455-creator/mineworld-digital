@@ -23,14 +23,14 @@ export default function Testimonials() {
   return (
     <section>
       <div className="container">
-        <div className="section-head center">
+        <div className="section-head center reveal">
           <span className="eyebrow">What clients say</span>
           <h2>Founders &amp; marketers who <span className="grad-text">stayed</span>.</h2>
         </div>
 
         <div className="test-grid">
-          {QUOTES.map((t) => (
-            <article key={t.name} className="test-card">
+          {QUOTES.map((t, i) => (
+            <article key={t.name} className="test-card reveal" style={{ transitionDelay: `${i * 100}ms` }}>
               <div className="quote" aria-hidden="true">“</div>
               <p>{t.q}</p>
               <div className="test-author">

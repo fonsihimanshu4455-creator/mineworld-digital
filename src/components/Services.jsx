@@ -42,7 +42,7 @@ export default function Services() {
   return (
     <section id="services">
       <div className="container">
-        <div className="section-head">
+        <div className="section-head reveal">
           <span className="eyebrow">What we do</span>
           <h2>Services built for <span className="grad-text">growth</span>, not impressions.</h2>
           <p>
@@ -51,8 +51,8 @@ export default function Services() {
         </div>
 
         <div className="services-grid">
-          {SERVICES.map((s) => (
-            <article key={s.title} className={`card service-card ${s.feature ? 'feature' : ''}`}>
+          {SERVICES.map((s, i) => (
+            <article key={s.title} className={`card service-card reveal ${s.feature ? 'feature' : ''}`} style={{ transitionDelay: `${i * 60}ms` }}>
               <div className="icon">{s.icon}</div>
               <h3>{s.title}</h3>
               <p>{s.desc}</p>

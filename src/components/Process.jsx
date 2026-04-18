@@ -9,14 +9,14 @@ export default function Process() {
   return (
     <section id="process">
       <div className="container">
-        <div className="section-head">
+        <div className="section-head reveal">
           <span className="eyebrow">How we work</span>
           <h2>A <span className="grad-text">4-step</span> system, not a generic retainer.</h2>
         </div>
 
         <div className="process-grid">
-          {STEPS.map((s) => (
-            <div key={s.n} className="process-step">
+          {STEPS.map((s, i) => (
+            <div key={s.n} className="process-step reveal" style={{ transitionDelay: `${i * 80}ms` }}>
               <div className="num">{s.n}</div>
               <h3>{s.title}</h3>
               <p>{s.desc}</p>
